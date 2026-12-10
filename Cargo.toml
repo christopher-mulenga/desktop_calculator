@@ -1,0 +1,13 @@
+[package]
+name = "desktop_calculator"
+version = "0.1.0"
+edition = "2021"
+description = "A lightweight Windows desktop calculator with a dark egui interface"
+license = "MIT"
+
+[dependencies]
+# eframe brings in egui (the GUI library) plus the window/event-loop plumbing.
+eframe = "0.29"
+
+[profile.release]
+opt-level = 3
